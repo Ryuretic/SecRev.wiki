@@ -57,7 +57,7 @@ Enter
 
     sudo python /mininet/examples/SecFrameTest/Security_Rev_TestBed.py    
 
-Gedit help    
+Git help    
 https://www.howtoforge.com/tutorial/install-git-and-github-on-ubuntu-14.04/#-pushing-files-in-local-repository-to-github-repository
 
 
