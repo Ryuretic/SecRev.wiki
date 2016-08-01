@@ -42,7 +42,7 @@ Web
 
     # !/etc/lighttpd/    
     # !/var/www/index.php    
-    #!/var/www/process_data.py    
+    #!/var/www/cgi-bin/process_data.py    
 
     # /etc/init.d/lighttpd start    
     # /etc/init.d/lighttpd stop    
