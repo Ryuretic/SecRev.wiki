@@ -1,6 +1,6 @@
 ## Welcome to the SecRev wiki!
 
-**After running SDN Hub Tutorial as SecRevFramework: **
+After instantiating the SDN Hub Tutorial (Renamed as SecRevFramework):
 
 **Install**: gedit, idle, lighttpd, sslstrip, nmap, python_scapy, netifaces, php5-cgi
 Install: netifaces (sudo pip install netifaces)
