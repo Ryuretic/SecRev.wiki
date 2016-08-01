@@ -1,10 +1,15 @@
 This file must be saved to the directory /var/www/cgi-bin/process_data.py
 
+Modify the permissions for this file:    
+    `sudo chmod 705 process_data.py`    
+
+Create the file and copy the following to the file. 
+
     #####################################################################
     # Ryuretic: A Modular Framework for RYU                             #
     # !/var/www/cgi-bin/process_data.py                                 #
     # Author:                                                           #
-    #   Jacob Cox (jcox70@gatech.edu)                                   #                             #
+    #   Jacob Cox (jcox70@gatech.edu)                                   #      
     # process_data.py                                                   #
     # date 12 May 2016                                                  #
     #####################################################################
