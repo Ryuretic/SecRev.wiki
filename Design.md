@@ -5,6 +5,7 @@ is comprised of the Event Handler, Policy Enforcer, and
 Policy Table. This framework also uses a RYU [16] controller
 supporting OpenFlow 1.3 [2]. The components implemented
 on this controller are written using Ryuretic [4].
+
 1) Event Handler: The Event Handler serves as the primary
 interface for the controller, responding to network events from
 the switch, security events from the Policy Enforcer, and
@@ -33,6 +34,7 @@ Policy Enforcer also generates the randomized passkey and
 a unique keyID, which is passed back to the Event Handler
 with the client’s other unique flow information (i.e., input port,
 MAC, and violation).
+
 3) Policy Table: The Policy Table simply stores the identification
 and flag state information for each client. As shown
 earlier in Fig. 2, the Policy Table stores keyID (primary
