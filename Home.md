@@ -24,6 +24,7 @@ Controller Files
 
 Enter (main term 1) 
    
+    cd ryu
     PYTHONPATH=. ./bin/ryu-manager ryu/app/SecRevCntrl/Ryuretic_Intf.py    
 
 Mininet Files     
@@ -55,7 +56,7 @@ Web
 
 Enter 
 
-    sudo python /mininet/examples/SecFrameTest/Security_Rev_TestBed.py    
+    sudo python mininet/examples/SecFrameTest/Security_Rev_TestBed.py    
 
 Git help    
 https://www.howtoforge.com/tutorial/install-git-and-github-on-ubuntu-14.04/#-pushing-files-in-local-repository-to-github-repository
